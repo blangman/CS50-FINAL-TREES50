@@ -8,3 +8,8 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
+# Virtualenvs and archives
+bin/
+.venv/
+venv/
+*.zip
